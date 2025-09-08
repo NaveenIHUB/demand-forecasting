@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+.demand1/
+demand1/
+
+# Site-packages (don’t commit installed libraries)
+Lib/
+lib/
+Lib64/
+lib64/
+*.egg-info/
+*.dist-info/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large data/model files
+*.pt
+*.h5
+*.pkl
+*.joblib
+
+# CSV datasets (ignore large data, but you can whitelist small ones)
+*.csv
+!requirements.txt   # keep requirements.txt tracked
+
